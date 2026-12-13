@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Styles | Front-End & UI/UX Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="logo">Alex<span>Styles</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">UI/UX Designer &amp; Front-End Developer</p>
+        <h1>Crafting clean, responsive web experiences.</h1>
+        <p class="hero-subtitle">
+          I build accessible, user-centered interfaces with modern HTML, responsive CSS Grid/Flexbox, and thoughtful micro-interactions.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <button type="button" class="btn btn-secondary" data-modal-target="contactModal">Get in Touch</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2>About Me</h2>
+      <p>
+        Hi, I'm Alex Styles. I focus on turning complex ideas into intuitive digital products that work seamlessly on mobile phones, tablets, and desktop screens.
+      </p>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="card-badge">Responsive Web</div>
+          <h3>TechPulse Corporate Redesign</h3>
+          <p>Mobile-first corporate site featuring fluid typography, CSS Grid layouts, and streamlined navigation.</p>
+          <div class="card-footer">
+            <span class="tooltip-wrapper">
+              <button type="button" class="btn-link" data-modal-target="projectModal1">Project Details</button>
+              <span class="tooltip-text" role="tooltip">Open case study overview</span>
+            </span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-badge">E-Commerce UI</div>
+          <h3>Veloce Storefront Catalog</h3>
+          <p>Auto-fitting product card grid using CSS Grid minmax() and accessible hover states for fast browsing.</p>
+          <div class="card-footer">
+            <span class="tooltip-wrapper">
+              <button type="button" class="btn-link" data-modal-target="projectModal2">Project Details</button>
+              <span class="tooltip-text" role="tooltip">Open case study overview</span>
+            </span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-badge">Design System</div>
+          <h3>PulseUI Component Kit</h3>
+          <p>Reusable modals, tooltips, and high-contrast form controls built with semantic HTML and custom properties.</p>
+          <div class="card-footer">
+            <span class="tooltip-wrapper">
+              <button type="button" class="btn-link" data-modal-target="projectModal3">Project Details</button>
+              <span class="tooltip-text" role="tooltip">Open case study overview</span>
+            </span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section container">
+      <h2>Core Skills</h2>
+      <ul class="skills-list">
+        <li>Semantic HTML5</li>
+        <li>Responsive CSS3</li>
+        <li>CSS Grid &amp; Flexbox</li>
+        <li>UI/UX Prototyping</li>
+        <li>WCAG Accessibility</li>
+        <li>Interactive Components</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section container contact-box">
+      <h2>Let's Work Together</h2>
+      <p>Have a front-end or UI/UX project in mind? Open the quick contact modal to send a message.</p>
+      <button type="button" class="btn btn-primary" data-modal-target="contactModal">Open Contact Form</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Alex Styles. Built with semantic HTML, responsive CSS, and Microsoft Copilot.</p>
+    </div>
+  </footer>
+
+  <!-- Modals -->
+  <div id="projectModal1" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal1Title" hidden>
+    <div class="modal-content">
+      <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
+      <h3 id="modal1Title">TechPulse Corporate Redesign</h3>
+      <p><strong>Challenge:</strong> Improve mobile readability and desktop navigation consistency.</p>
+      <p><strong>Solution:</strong> Implemented mobile-first base styles, min-width media queries at 768px and 1024px, and fluid viewport headings.</p>
+    </div>
+  </div>
+
+  <div id="projectModal2" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal2Title" hidden>
+    <div class="modal-content">
+      <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
+      <h3 id="modal2Title">Veloce Storefront Catalog</h3>
+      <p><strong>Challenge:</strong> Support 1-to-4 column layouts without brittle breakpoint overrides.</p>
+      <p><strong>Solution:</strong> Used <code>repeat(auto-fit, minmax(260px, 1fr))</code> with smooth card elevation transitions.</p>
+    </div>
+  </div>
+
+  <div id="projectModal3" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal3Title" hidden>
+    <div class="modal-content">
+      <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
+      <h3 id="modal3Title">PulseUI Component Kit</h3>
+      <p><strong>Challenge:</strong> Standardize interactive feedback across product teams.</p>
+      <p><strong>Solution:</strong> Created accessible tooltips, keyboard-dismissible modals, and WCAG AA color contrast tokens.</p>
+    </div>
+  </div>
+
+  <div id="contactModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle" hidden>
+    <div class="modal-content">
+      <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
+      <h3 id="contactModalTitle">Contact Alex Styles</h3>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent.'); this.closest('.modal').hidden = true;">
+        <label for="name">Name</label>
+        <input id="name" type="text" required placeholder="Your name" />
+        <label for="email">Email</label>
+        <input id="email" type="email" required placeholder="you@example.com" />
+        <label for="message">Message</label>
+        <textarea id="message" rows="3" required placeholder="Tell me about your project..."></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('[data-modal-target]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const modal = document.getElementById(btn.dataset.modalTarget);
+        if (modal) modal.hidden = false;
+      });
+    });
+    document.querySelectorAll('.modal-close').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.closest('.modal').hidden = true;
+      });
+    });
+    document.querySelectorAll('.modal').forEach(modal => {
+      modal.addEventListener('click', e => {
+        if (e.target === modal) modal.hidden = true;
+      });
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        document.querySelectorAll('.modal').forEach(m => m.hidden = true);
+      }
+    });
+  </script>
+</body>
+</html>
